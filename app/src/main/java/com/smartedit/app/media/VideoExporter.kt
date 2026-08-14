@@ -3,7 +3,7 @@ package com.smartedit.app.media
 import android.content.Context
 import android.os.Handler
 import android.os.Looper
-import androidx.media3.common.Effects
+import androidx.media3.effect.Effects
 import androidx.media3.common.MediaItem
 import androidx.media3.transformer.Composition
 import androidx.media3.transformer.EditedMediaItem
